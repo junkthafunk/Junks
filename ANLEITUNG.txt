@@ -1,0 +1,51 @@
+JUNKS V1.72 – Handy / PWA
+========================
+
+Dieses Paket ist eine vollständige, eigenständige Web-App zum privaten Hosten.
+Es wurde noch nicht veröffentlicht und ist keine Android-APK oder iOS-IPA.
+
+1. Alle Dateien zusammen in einen Ordner entpacken.
+2. Den Ordner über einen statischen HTTPS-Webserver bereitstellen.
+   Wichtig: index.html, manifest.webmanifest, sw.js und beide Icons müssen
+   im selben Verzeichnis liegen. Es ist kein Backend erforderlich.
+3. Die HTTPS-Adresse auf dem Handy in einem echten Browser öffnen.
+   Android / Chrome: Browser-Menü -> App installieren / Zum Startbildschirm.
+   iPhone / Safari: Teilen -> Zum Home-Bildschirm.
+4. Einmal online öffnen, damit der Offline-Cache angelegt werden kann.
+   Danach lässt sich die installierte App normalerweise auch offline starten.
+5. Handy-Modus im Spiel unter Einstellungen > Anzeige aktivieren, falls er
+   nicht automatisch erkannt wurde. Die App versucht ein festes Querformat.
+   Nicht jeder Browser lässt eine Orientierungssperre zu; in Hochformat
+   fordert Junks zum Drehen des Geräts auf.
+
+Die HTML-Datei index.html kann auch ohne Installation direkt in einem
+Browser geöffnet werden, der lokale HTML-Dateien tatsächlich ausführt.
+Die ChatGPT-Dateivorschau und manche Dateiverwaltungen zeigen stattdessen
+nur den Quellcode. Das kann die HTML-Datei nicht selbst umstellen.
+
+HUD: Einstellungen > Anzeige > Handy-Knöpfe verschieben.
+Einstellungen > Anzeige > Handy-Knöpfe anpassen:
+Sichtbarkeit und Größe (40–250 Prozent). Pause bleibt erreichbar.
+Die Handy-Grafik und die HUD-Positionen werden getrennt vom PC-Profil gespeichert.
+
+Touch:
+- Joystick links: bewegen; Sprint antippen, Sprung halten.
+- Auf freier Spielfläche wischen: umsehen.
+- Aktion: schlagen/essen/platzieren. Bogen wird beim Halten gespannt.
+- Nutzen / Sammeln: einzeln interagieren oder alles in 2 m aufsammeln.
+- Ablegen halten: zunehmend schneller ablegen.
+- Hotbar antippen, Inventar per Touch bewegen.
+- Im Inventar Einzeln aktivieren, Stapel antippen und über Crafting-Felder ziehen.
+- In der Karte mit zwei Fingern zoomen.
+- Der Scanner und das Baumenü werden erst nach dem jeweiligen Upgrade eingeblendet.
+
+Spielstände:
+Die ursprünglichen fünf Speicherplätze bleiben unverändert und werden
+im lokalen Browser gespeichert. Ein neuer Browser oder eine HTTPS-Domain
+kann einen anderen Speicherbereich verwenden. Die Spielstände können
+über die vorhandene Export-/Importfunktion im Weltmenü übertragen werden.
+Wenn ein Browser seine lokalen Website-Daten löscht, gehen ungesicherte
+Spielstände verloren. Daher empfiehlt sich regelmäßiger Export.
+
+Die HTML-Datei enthält die vollständige Engine und alle vorhandenen Assets.
+Kein Online-Konto und keine neue Datenbank werden benötigt.
