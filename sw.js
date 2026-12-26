@@ -1,6 +1,6 @@
 'use strict';
 // Static game shell only. The five save slots remain in localStorage.
-const CACHE='junks-shell-v172';
+const CACHE='junks-shell-v173';
 const BASE=new URL('./',self.registration.scope);
 const files=['index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
 const assets=new Set(files.map(x=>new URL(x,BASE).href));
@@ -15,7 +15,7 @@ self.addEventListener('fetch',event=>{
  const request=event.request,u=new URL(request.url);
  if(request.method!=='GET'||u.origin!==BASE.origin||!u.pathname.startsWith(BASE.pathname))return;
  if(request.mode==='navigate'&&(u.pathname===BASE.pathname||u.pathname===new URL(index).pathname)){
-  event.respondWith(fetch(request).then(async response=>{
+  event.respondWith(fetch(request,{cache:"no-store"}).then(async response=>{
    if(response.ok){try{const cache=await caches.open(CACHE);await cache.put(index,response.clone());}catch{}}
    return response;
   }).catch(async()=>await caches.match(index)||Response.error()));
